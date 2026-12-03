@@ -31,6 +31,7 @@ MODULES = [
 # merely placing a file under scripts/, tests/ or references/ is not enough.
 OPTIONAL_FILES = (
     "README.md", "LICENSE", "references/licensing.md", "config.example.json",
+    "assets/readme-banner.png",
     ".gitignore", ".gitattributes", "agents/openai.yaml", ".github/workflows/ci.yml",
     "scripts/inspect_inputs.py", "scripts/build_package.py",
     "tests/test_inspect_inputs.py", "tests/test_build_package.py",

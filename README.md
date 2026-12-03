@@ -1,3 +1,5 @@
+![短肽 cryo-EM 结构存档助手](assets/readme-banner.png)
+
 # 短肽 cryo-EM 结构存档助手
 
 **整理实验参数 → 准备 OneDep 表单 → 核对保存结果。**
